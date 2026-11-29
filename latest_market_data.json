@@ -2,7 +2,7 @@
   "ok": true,
   "model_version": "1.0 + 2.0",
   "decision_clock": "台灣時間 08:30 開盤前",
-  "generated_at": "2026-11-28T03:37:55+00:00",
+  "generated_at": "2026-11-29T02:44:54+00:00",
   "trading_day": "2026-11-27",
   "input": {
     "taiexCloseMa20Pct": -3.8014,
@@ -17,10 +17,10 @@
     "breadthPositive": false,
     "tpexRelative5": -0.5583000000000009,
     "tpexRelative20": -9.761099999999999,
-    "basisPercentile": 47.19,
+    "basisPercentile": 47.73,
     "nightPct": 0.3277,
     "foreignOiPct": -80.6214,
-    "pcrPercentile": 40.91,
+    "pcrPercentile": 42.86,
     "priceRet5": 9.0882,
     "marginRet5": -1.1615,
     "marginRet20": -31.0033,
@@ -149,9 +149,9 @@
       "foreign_oi_pct": -80.6214,
       "pcr_oi": 46.67,
       "pcr_date": "2026/11/27",
-      "pcr_percentile": 40.91,
+      "pcr_percentile": 42.86,
       "basis_pct": 0.1397,
-      "basis_percentile": 47.19
+      "basis_percentile": 47.73
     },
     "credit": {
       "margin_previous": 434484476.0,
@@ -169,7 +169,7 @@
       "close": 9186.71,
       "previous": 8774.86,
       "change_pct": 4.6935,
-      "crosscheck": "2026-11-25｜History of Market 8,774.86／Nasdaq 8,774.86，差異 0.00%",
+      "crosscheck": "2026-11-27｜History of Market 9,186.71／Nasdaq 9,186.71，差異 0.00%",
       "history": [
         {
           "date": "2026-09-03",
@@ -586,11 +586,10 @@
         },
         {
           "date": "2026-11-27",
-          "open": 8774.86,
+          "open": 9036.29,
           "high": 9213.64,
           "low": 8789.31,
-          "close": 9186.71,
-          "snapshot": true
+          "close": 9186.71
         }
       ],
       "ret5": -2.4736,
@@ -1017,11 +1016,10 @@
         },
         {
           "date": "2026-11-27",
-          "open": 23585.8,
+          "open": 23958.46,
           "high": 24149.09,
           "low": 23690.6,
-          "close": 24129.5,
-          "snapshot": true
+          "close": 24129.5
         }
       ],
       "ret5": 1.0482,
@@ -1032,320 +1030,8 @@
       "drawdown20": -12.4934
     },
     "foreign_fx": {
-      "signal": "divergent",
-      "foreign_direction": "up",
-      "twd_direction": "down",
-      "as_of": "2026-11-20",
-      "foreign_as_of": "2026-11-27",
-      "fx_as_of": "2026-11-20",
-      "foreign_latest_bn": -29.628,
-      "usd_twd_latest": 32.97,
-      "foreign_ma5_bn": -43.73,
-      "foreign_ma20_bn": -54.59,
-      "usd_twd_ma5": 32.95,
-      "usd_twd_ma20": 32.7595,
-      "history": [
-        {
-          "date": "2026-09-07",
-          "foreign_net_bn": 88.308,
-          "usd_twd": null
-        },
-        {
-          "date": "2026-09-08",
-          "foreign_net_bn": 13.269,
-          "usd_twd": 31.51
-        },
-        {
-          "date": "2026-09-09",
-          "foreign_net_bn": 20.924,
-          "usd_twd": 31.46
-        },
-        {
-          "date": "2026-09-10",
-          "foreign_net_bn": -38.334,
-          "usd_twd": 31.55
-        },
-        {
-          "date": "2026-09-11",
-          "foreign_net_bn": -89.27,
-          "usd_twd": 31.64
-        },
-        {
-          "date": "2026-09-14",
-          "foreign_net_bn": -36.964,
-          "usd_twd": 31.77
-        },
-        {
-          "date": "2026-09-15",
-          "foreign_net_bn": -62.699,
-          "usd_twd": 31.86
-        },
-        {
-          "date": "2026-09-16",
-          "foreign_net_bn": -17.98,
-          "usd_twd": 31.8
-        },
-        {
-          "date": "2026-09-17",
-          "foreign_net_bn": 12.185,
-          "usd_twd": 31.89
-        },
-        {
-          "date": "2026-09-18",
-          "foreign_net_bn": 86.994,
-          "usd_twd": 31.82
-        },
-        {
-          "date": "2026-09-21",
-          "foreign_net_bn": 20.479,
-          "usd_twd": 31.75
-        },
-        {
-          "date": "2026-09-22",
-          "foreign_net_bn": 45.321,
-          "usd_twd": 31.71
-        },
-        {
-          "date": "2026-09-23",
-          "foreign_net_bn": 37.313,
-          "usd_twd": 31.73
-        },
-        {
-          "date": "2026-09-24",
-          "foreign_net_bn": -32.965,
-          "usd_twd": 31.82
-        },
-        {
-          "date": "2026-09-25",
-          "foreign_net_bn": null,
-          "usd_twd": 31.82
-        },
-        {
-          "date": "2026-09-28",
-          "foreign_net_bn": null,
-          "usd_twd": 31.82
-        },
-        {
-          "date": "2026-09-29",
-          "foreign_net_bn": -62.583,
-          "usd_twd": 31.9
-        },
-        {
-          "date": "2026-09-30",
-          "foreign_net_bn": 30.857,
-          "usd_twd": 31.85
-        },
-        {
-          "date": "2026-10-01",
-          "foreign_net_bn": 21.937,
-          "usd_twd": 32.01
-        },
-        {
-          "date": "2026-10-02",
-          "foreign_net_bn": 2.622,
-          "usd_twd": 32.01
-        },
-        {
-          "date": "2026-10-05",
-          "foreign_net_bn": 71.897,
-          "usd_twd": 31.77
-        },
-        {
-          "date": "2026-10-06",
-          "foreign_net_bn": -6.657,
-          "usd_twd": 31.79
-        },
-        {
-          "date": "2026-10-07",
-          "foreign_net_bn": -13.044,
-          "usd_twd": 31.88
-        },
-        {
-          "date": "2026-10-08",
-          "foreign_net_bn": -75.852,
-          "usd_twd": 31.94
-        },
-        {
-          "date": "2026-10-09",
-          "foreign_net_bn": null,
-          "usd_twd": 31.94
-        },
-        {
-          "date": "2026-10-12",
-          "foreign_net_bn": -52.198,
-          "usd_twd": null
-        },
-        {
-          "date": "2026-10-13",
-          "foreign_net_bn": -165.291,
-          "usd_twd": 32.16
-        },
-        {
-          "date": "2026-10-14",
-          "foreign_net_bn": -20.037,
-          "usd_twd": 32.16
-        },
-        {
-          "date": "2026-10-15",
-          "foreign_net_bn": -302.555,
-          "usd_twd": 32.4
-        },
-        {
-          "date": "2026-10-16",
-          "foreign_net_bn": -46.147,
-          "usd_twd": 32.4
-        },
-        {
-          "date": "2026-10-19",
-          "foreign_net_bn": -76.743,
-          "usd_twd": 32.5
-        },
-        {
-          "date": "2026-10-20",
-          "foreign_net_bn": -79.54,
-          "usd_twd": 32.64
-        },
-        {
-          "date": "2026-10-21",
-          "foreign_net_bn": 2.239,
-          "usd_twd": 32.42
-        },
-        {
-          "date": "2026-10-22",
-          "foreign_net_bn": -81.582,
-          "usd_twd": 32.54
-        },
-        {
-          "date": "2026-10-23",
-          "foreign_net_bn": null,
-          "usd_twd": 32.54
-        },
-        {
-          "date": "2026-10-26",
-          "foreign_net_bn": null,
-          "usd_twd": 32.54
-        },
-        {
-          "date": "2026-10-27",
-          "foreign_net_bn": -8.039,
-          "usd_twd": 32.48
-        },
-        {
-          "date": "2026-10-28",
-          "foreign_net_bn": 15.957,
-          "usd_twd": 32.42
-        },
-        {
-          "date": "2026-10-29",
-          "foreign_net_bn": -68.815,
-          "usd_twd": 32.53
-        },
-        {
-          "date": "2026-10-30",
-          "foreign_net_bn": -112.467,
-          "usd_twd": 32.59
-        },
-        {
-          "date": "2026-11-02",
-          "foreign_net_bn": -73.521,
-          "usd_twd": 32.58
-        },
-        {
-          "date": "2026-11-03",
-          "foreign_net_bn": -107.307,
-          "usd_twd": 32.79
-        },
-        {
-          "date": "2026-11-04",
-          "foreign_net_bn": -149.9,
-          "usd_twd": 32.82
-        },
-        {
-          "date": "2026-11-05",
-          "foreign_net_bn": -102.461,
-          "usd_twd": 32.94
-        },
-        {
-          "date": "2026-11-06",
-          "foreign_net_bn": -91.188,
-          "usd_twd": 32.85
-        },
-        {
-          "date": "2026-11-09",
-          "foreign_net_bn": -90.056,
-          "usd_twd": 32.82
-        },
-        {
-          "date": "2026-11-10",
-          "foreign_net_bn": -34.117,
-          "usd_twd": 32.86
-        },
-        {
-          "date": "2026-11-11",
-          "foreign_net_bn": -0.766,
-          "usd_twd": null
-        },
-        {
-          "date": "2026-11-12",
-          "foreign_net_bn": -0.685,
-          "usd_twd": 32.93
-        },
-        {
-          "date": "2026-11-13",
-          "foreign_net_bn": 28.837,
-          "usd_twd": 32.87
-        },
-        {
-          "date": "2026-11-16",
-          "foreign_net_bn": -70.189,
-          "usd_twd": 32.98
-        },
-        {
-          "date": "2026-11-17",
-          "foreign_net_bn": -38.094,
-          "usd_twd": 32.93
-        },
-        {
-          "date": "2026-11-18",
-          "foreign_net_bn": -76.564,
-          "usd_twd": 32.95
-        },
-        {
-          "date": "2026-11-19",
-          "foreign_net_bn": -24.312,
-          "usd_twd": 32.92
-        },
-        {
-          "date": "2026-11-20",
-          "foreign_net_bn": -9.511,
-          "usd_twd": 32.97
-        },
-        {
-          "date": "2026-11-23",
-          "foreign_net_bn": -28.948,
-          "usd_twd": null
-        },
-        {
-          "date": "2026-11-24",
-          "foreign_net_bn": -50.39,
-          "usd_twd": null
-        },
-        {
-          "date": "2026-11-25",
-          "foreign_net_bn": -123.655,
-          "usd_twd": null
-        },
-        {
-          "date": "2026-11-26",
-          "foreign_net_bn": -49.181,
-          "usd_twd": null
-        },
-        {
-          "date": "2026-11-27",
-          "foreign_net_bn": -29.628,
-          "usd_twd": null
-        }
-      ]
+      "signal": "unavailable",
+      "history": []
     }
   },
   "charts": {
@@ -1765,11 +1451,10 @@
       },
       {
         "date": "2026-11-27",
-        "open": 8774.86,
+        "open": 9036.29,
         "high": 9213.64,
         "low": 8789.31,
-        "close": 9186.71,
-        "snapshot": true
+        "close": 9186.71
       }
     ],
     "taiex": [
@@ -2758,308 +2443,7 @@
         "close": 39492.0
       }
     ],
-    "foreignFx": [
-      {
-        "date": "2026-09-07",
-        "foreign_net_bn": 88.308,
-        "usd_twd": null
-      },
-      {
-        "date": "2026-09-08",
-        "foreign_net_bn": 13.269,
-        "usd_twd": 31.51
-      },
-      {
-        "date": "2026-09-09",
-        "foreign_net_bn": 20.924,
-        "usd_twd": 31.46
-      },
-      {
-        "date": "2026-09-10",
-        "foreign_net_bn": -38.334,
-        "usd_twd": 31.55
-      },
-      {
-        "date": "2026-09-11",
-        "foreign_net_bn": -89.27,
-        "usd_twd": 31.64
-      },
-      {
-        "date": "2026-09-14",
-        "foreign_net_bn": -36.964,
-        "usd_twd": 31.77
-      },
-      {
-        "date": "2026-09-15",
-        "foreign_net_bn": -62.699,
-        "usd_twd": 31.86
-      },
-      {
-        "date": "2026-09-16",
-        "foreign_net_bn": -17.98,
-        "usd_twd": 31.8
-      },
-      {
-        "date": "2026-09-17",
-        "foreign_net_bn": 12.185,
-        "usd_twd": 31.89
-      },
-      {
-        "date": "2026-09-18",
-        "foreign_net_bn": 86.994,
-        "usd_twd": 31.82
-      },
-      {
-        "date": "2026-09-21",
-        "foreign_net_bn": 20.479,
-        "usd_twd": 31.75
-      },
-      {
-        "date": "2026-09-22",
-        "foreign_net_bn": 45.321,
-        "usd_twd": 31.71
-      },
-      {
-        "date": "2026-09-23",
-        "foreign_net_bn": 37.313,
-        "usd_twd": 31.73
-      },
-      {
-        "date": "2026-09-24",
-        "foreign_net_bn": -32.965,
-        "usd_twd": 31.82
-      },
-      {
-        "date": "2026-09-25",
-        "foreign_net_bn": null,
-        "usd_twd": 31.82
-      },
-      {
-        "date": "2026-09-28",
-        "foreign_net_bn": null,
-        "usd_twd": 31.82
-      },
-      {
-        "date": "2026-09-29",
-        "foreign_net_bn": -62.583,
-        "usd_twd": 31.9
-      },
-      {
-        "date": "2026-09-30",
-        "foreign_net_bn": 30.857,
-        "usd_twd": 31.85
-      },
-      {
-        "date": "2026-10-01",
-        "foreign_net_bn": 21.937,
-        "usd_twd": 32.01
-      },
-      {
-        "date": "2026-10-02",
-        "foreign_net_bn": 2.622,
-        "usd_twd": 32.01
-      },
-      {
-        "date": "2026-10-05",
-        "foreign_net_bn": 71.897,
-        "usd_twd": 31.77
-      },
-      {
-        "date": "2026-10-06",
-        "foreign_net_bn": -6.657,
-        "usd_twd": 31.79
-      },
-      {
-        "date": "2026-10-07",
-        "foreign_net_bn": -13.044,
-        "usd_twd": 31.88
-      },
-      {
-        "date": "2026-10-08",
-        "foreign_net_bn": -75.852,
-        "usd_twd": 31.94
-      },
-      {
-        "date": "2026-10-09",
-        "foreign_net_bn": null,
-        "usd_twd": 31.94
-      },
-      {
-        "date": "2026-10-12",
-        "foreign_net_bn": -52.198,
-        "usd_twd": null
-      },
-      {
-        "date": "2026-10-13",
-        "foreign_net_bn": -165.291,
-        "usd_twd": 32.16
-      },
-      {
-        "date": "2026-10-14",
-        "foreign_net_bn": -20.037,
-        "usd_twd": 32.16
-      },
-      {
-        "date": "2026-10-15",
-        "foreign_net_bn": -302.555,
-        "usd_twd": 32.4
-      },
-      {
-        "date": "2026-10-16",
-        "foreign_net_bn": -46.147,
-        "usd_twd": 32.4
-      },
-      {
-        "date": "2026-10-19",
-        "foreign_net_bn": -76.743,
-        "usd_twd": 32.5
-      },
-      {
-        "date": "2026-10-20",
-        "foreign_net_bn": -79.54,
-        "usd_twd": 32.64
-      },
-      {
-        "date": "2026-10-21",
-        "foreign_net_bn": 2.239,
-        "usd_twd": 32.42
-      },
-      {
-        "date": "2026-10-22",
-        "foreign_net_bn": -81.582,
-        "usd_twd": 32.54
-      },
-      {
-        "date": "2026-10-23",
-        "foreign_net_bn": null,
-        "usd_twd": 32.54
-      },
-      {
-        "date": "2026-10-26",
-        "foreign_net_bn": null,
-        "usd_twd": 32.54
-      },
-      {
-        "date": "2026-10-27",
-        "foreign_net_bn": -8.039,
-        "usd_twd": 32.48
-      },
-      {
-        "date": "2026-10-28",
-        "foreign_net_bn": 15.957,
-        "usd_twd": 32.42
-      },
-      {
-        "date": "2026-10-29",
-        "foreign_net_bn": -68.815,
-        "usd_twd": 32.53
-      },
-      {
-        "date": "2026-10-30",
-        "foreign_net_bn": -112.467,
-        "usd_twd": 32.59
-      },
-      {
-        "date": "2026-11-02",
-        "foreign_net_bn": -73.521,
-        "usd_twd": 32.58
-      },
-      {
-        "date": "2026-11-03",
-        "foreign_net_bn": -107.307,
-        "usd_twd": 32.79
-      },
-      {
-        "date": "2026-11-04",
-        "foreign_net_bn": -149.9,
-        "usd_twd": 32.82
-      },
-      {
-        "date": "2026-11-05",
-        "foreign_net_bn": -102.461,
-        "usd_twd": 32.94
-      },
-      {
-        "date": "2026-11-06",
-        "foreign_net_bn": -91.188,
-        "usd_twd": 32.85
-      },
-      {
-        "date": "2026-11-09",
-        "foreign_net_bn": -90.056,
-        "usd_twd": 32.82
-      },
-      {
-        "date": "2026-11-10",
-        "foreign_net_bn": -34.117,
-        "usd_twd": 32.86
-      },
-      {
-        "date": "2026-11-11",
-        "foreign_net_bn": -0.766,
-        "usd_twd": null
-      },
-      {
-        "date": "2026-11-12",
-        "foreign_net_bn": -0.685,
-        "usd_twd": 32.93
-      },
-      {
-        "date": "2026-11-13",
-        "foreign_net_bn": 28.837,
-        "usd_twd": 32.87
-      },
-      {
-        "date": "2026-11-16",
-        "foreign_net_bn": -70.189,
-        "usd_twd": 32.98
-      },
-      {
-        "date": "2026-11-17",
-        "foreign_net_bn": -38.094,
-        "usd_twd": 32.93
-      },
-      {
-        "date": "2026-11-18",
-        "foreign_net_bn": -76.564,
-        "usd_twd": 32.95
-      },
-      {
-        "date": "2026-11-19",
-        "foreign_net_bn": -24.312,
-        "usd_twd": 32.92
-      },
-      {
-        "date": "2026-11-20",
-        "foreign_net_bn": -9.511,
-        "usd_twd": 32.97
-      },
-      {
-        "date": "2026-11-23",
-        "foreign_net_bn": -28.948,
-        "usd_twd": null
-      },
-      {
-        "date": "2026-11-24",
-        "foreign_net_bn": -50.39,
-        "usd_twd": null
-      },
-      {
-        "date": "2026-11-25",
-        "foreign_net_bn": -123.655,
-        "usd_twd": null
-      },
-      {
-        "date": "2026-11-26",
-        "foreign_net_bn": -49.181,
-        "usd_twd": null
-      },
-      {
-        "date": "2026-11-27",
-        "foreign_net_bn": -29.628,
-        "usd_twd": null
-      }
-    ]
+    "foreignFx": []
   },
   "sources": {
     "twse": "https://www.twse.com.tw/",
@@ -3072,5 +2456,8 @@
     "nasdaq": "https://www.nasdaq.com/market-activity/index/comp",
     "fred_fx": "https://fred.stlouisfed.org/series/DEXTAUS"
   },
-  "errors": []
+  "errors": [
+    "foreign_fx: API連線失敗（已重試3次）：urllib第1次：The read operation timed out; curl第1次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-02&coed=2026-11-29']' returned non-zero exit status 92.; urllib第2次：The read operation timed out; curl第2次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-02&coed=2026-11-29']' returned non-zero exit status 92.; urllib第3次：The read operation timed out; curl第3次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-02&coed=2026-11-29']' returned non-zero exit status 92.",
+    "foreign_fx: 外資與新台幣匯率同步資料取得失敗"
+  ]
 }
