@@ -2,26 +2,26 @@
   "ok": true,
   "model_version": "1.0 + 2.0",
   "decision_clock": "台灣時間 08:30 開盤前",
-  "generated_at": "2026-12-03T21:16:08+00:00",
-  "trading_day": "2026-12-03",
+  "generated_at": "2026-12-04T10:52:55+00:00",
+  "trading_day": "2026-12-04",
   "input": {
-    "taiexCloseMa20Pct": 3.7549,
-    "taiexMa20Slope5": -1.5429,
-    "taiexRet20": 1.1266,
+    "taiexCloseMa20Pct": 0.9334,
+    "taiexMa20Slope5": -0.6773,
+    "taiexRet20": 3.1783,
     "taiexSupport": true,
-    "tpexCloseMa20Pct": 5.9199,
-    "tpexMa20Slope5": -3.2761,
-    "tpexRet20": 1.0732,
+    "tpexCloseMa20Pct": 3.3956,
+    "tpexMa20Slope5": -1.748,
+    "tpexRet20": 4.5655,
     "tpexSupport": true,
-    "bothUp": true,
-    "breadthPositive": true,
-    "tpexRelative5": 4.718399999999999,
-    "tpexRelative20": -0.053400000000000114,
-    "basisPercentile": 25.0,
-    "nightPct": -1.4405,
-    "foreignOiPct": -80.2926,
-    "pcrPercentile": 95.45,
-    "priceRet5": 7.3848,
+    "bothUp": false,
+    "breadthPositive": false,
+    "tpexRelative5": 7.032,
+    "tpexRelative20": 1.3872,
+    "basisPercentile": 1.18,
+    "nightPct": 3.8609,
+    "foreignOiPct": -80.2277,
+    "pcrPercentile": 73.91,
+    "priceRet5": 4.2113,
     "marginRet5": 0.7842,
     "marginRet20": -24.031,
     "shortRet5": 18.9061,
@@ -31,12 +31,12 @@
     "nasdaqRet5": 5.0336,
     "nasdaqRet20": -3.7437,
     "soxRelative20": 1.1498,
-    "atrPercentile": 92.86,
-    "drawdown20": -5.0027,
+    "atrPercentile": 85.92,
+    "drawdown20": -7.4422,
     "bearGap": true
   },
   "classic_input": {
-    "taiexAboveMa5": true,
+    "taiexAboveMa5": false,
     "taiexAboveMa10": true,
     "taiexAboveMa20": true,
     "tpexAboveMa5": true,
@@ -44,67 +44,116 @@
     "tpexAboveMa20": true,
     "taiexSupport": true,
     "tpexSupport": true,
-    "bothUp": true,
-    "breadthPositive": true,
-    "basisPct": -0.1049,
-    "nightPct": -1.4405,
-    "foreignNet": -106688,
-    "pcrOi": 71.83,
-    "pricePct": 1.9177,
-    "marginPct": 0.855,
-    "shortPct": 2.0393,
+    "bothUp": false,
+    "breadthPositive": false,
+    "basisPct": -0.6676,
+    "nightPct": 3.8609,
+    "foreignNet": -103586,
+    "pcrOi": 57.9,
+    "pricePct": -2.5679,
+    "marginPct": null,
+    "shortPct": null,
     "soxPct": 3.9005,
     "soxRet5": 13.988,
     "bearGap": true
   },
-  "previous_reference": null,
+  "previous_reference": {
+    "trading_day": "2026-12-03",
+    "input": {
+      "taiexCloseMa20Pct": 3.7549,
+      "taiexMa20Slope5": -1.5429,
+      "taiexRet20": 1.1266,
+      "taiexSupport": true,
+      "tpexCloseMa20Pct": 5.9199,
+      "tpexMa20Slope5": -3.2761,
+      "tpexRet20": 1.0732,
+      "tpexSupport": true,
+      "bothUp": true,
+      "breadthPositive": true,
+      "tpexRelative5": 4.718399999999999,
+      "tpexRelative20": -0.053400000000000114,
+      "basisPercentile": 25.0,
+      "nightPct": -1.4405,
+      "foreignOiPct": -80.2926,
+      "pcrPercentile": 95.45,
+      "priceRet5": 7.3848,
+      "marginRet5": 0.7842,
+      "marginRet20": -24.031,
+      "shortRet5": 18.9061,
+      "soxRet1": 3.9005,
+      "soxRet5": 13.988,
+      "soxRet20": -2.5939,
+      "nasdaqRet5": 5.0336,
+      "nasdaqRet20": -3.7437,
+      "soxRelative20": 1.1498,
+      "atrPercentile": 92.86,
+      "drawdown20": -5.0027,
+      "bearGap": true
+    },
+    "classic_input": {
+      "taiexAboveMa5": true,
+      "taiexAboveMa10": true,
+      "taiexAboveMa20": true,
+      "tpexAboveMa5": true,
+      "tpexAboveMa10": true,
+      "tpexAboveMa20": true,
+      "taiexSupport": true,
+      "tpexSupport": true,
+      "bothUp": true,
+      "breadthPositive": true,
+      "basisPct": -0.1049,
+      "nightPct": -1.4405,
+      "foreignNet": -106688,
+      "pcrOi": 71.83,
+      "pricePct": 1.9177,
+      "marginPct": 0.855,
+      "shortPct": 2.0393,
+      "soxPct": 3.9005,
+      "soxRet5": 13.988,
+      "bearGap": true
+    }
+  },
   "data_quality": {
     "completeness": 100.0,
     "critical_missing": []
   },
   "market": {
     "taiex": {
-      "close": 42043.09,
-      "previous": 41252.01,
+      "close": 40963.46,
+      "previous": 42043.09,
       "mas": {
-        "5": 41052.55,
-        "10": 39557.75,
-        "20": 40521.55
+        "5": 41383.63,
+        "10": 40050.77,
+        "20": 40584.64
       },
-      "ret5": 7.3848,
-      "ret20": 1.1266
+      "ret5": 4.2113,
+      "ret20": 3.1783
     },
     "tpex": {
-      "close": 324.92,
-      "previous": 310.92,
+      "close": 317.9,
+      "previous": 324.92,
       "mas": {
-        "5": 308.43,
-        "10": 293.54,
-        "20": 306.76
+        "5": 314.86,
+        "10": 299.0,
+        "20": 307.46
       },
-      "ret5": 12.1032,
-      "ret20": 1.0732
+      "ret5": 11.2433,
+      "ret20": 4.5655
     },
     "futures": {
-      "day": 41999.0,
-      "night": 41394.0,
-      "night_date": "2026-12-03",
-      "foreign_net": -106688,
-      "open_interest": 132874.0,
-      "foreign_oi_pct": -80.2926,
-      "pcr_oi": 71.83,
-      "pcr_date": "2026/12/3",
-      "pcr_percentile": 95.45,
-      "basis_pct": -0.1049,
-      "basis_percentile": 25.0
+      "day": 40690.0,
+      "night": 42261.0,
+      "night_date": "2026-12-04",
+      "foreign_net": -103586,
+      "open_interest": 129115.0,
+      "foreign_oi_pct": -80.2277,
+      "pcr_oi": 57.9,
+      "pcr_date": "2026/12/4",
+      "pcr_percentile": 73.91,
+      "basis_pct": -0.6676,
+      "basis_percentile": 1.18
     },
     "credit": {
-      "margin_previous": 434179578.0,
-      "margin_current": 437891916.0,
-      "margin_pct": 0.855,
-      "short_previous": 202320.0,
-      "short_current": 206446.0,
-      "short_pct": 2.0393,
       "margin_ret5": 0.7842,
       "margin_ret20": -24.031,
       "short_ret5": 18.9061
@@ -114,7 +163,7 @@
       "close": 10002.29,
       "previous": 9626.8,
       "change_pct": 3.9005,
-      "crosscheck": "2026-12-02｜History of Market 9,626.80／Nasdaq 9,626.80，差異 0.00%",
+      "crosscheck": "2026-12-03｜History of Market 10,002.29／Nasdaq 10,002.29，差異 0.00%",
       "history": [
         {
           "date": "2026-09-10",
@@ -531,11 +580,10 @@
         },
         {
           "date": "2026-12-03",
-          "open": 9626.8,
+          "open": 9708.29,
           "high": 10093.44,
           "low": 9669.74,
-          "close": 10002.29,
-          "snapshot": true
+          "close": 10002.29
         }
       ],
       "ret5": 13.988,
@@ -962,19 +1010,18 @@
         },
         {
           "date": "2026-12-03",
-          "open": 24689.01,
+          "open": 24566.87,
           "high": 24865.43,
-          "low": 24506.62,
-          "close": 24773.02,
-          "snapshot": true
+          "low": 24506.61,
+          "close": 24773.02
         }
       ],
       "ret5": 5.0336,
       "ret20": -3.7437
     },
     "risk": {
-      "atr_percentile": 92.86,
-      "drawdown20": -5.0027
+      "atr_percentile": 85.92,
+      "drawdown20": -7.4422
     },
     "foreign_fx": {
       "signal": "unavailable",
@@ -1398,21 +1445,13 @@
       },
       {
         "date": "2026-12-03",
-        "open": 9626.8,
+        "open": 9708.29,
         "high": 10093.44,
         "low": 9669.74,
-        "close": 10002.29,
-        "snapshot": true
+        "close": 10002.29
       }
     ],
     "taiex": [
-      {
-        "date": "2026-09-04",
-        "open": 45991.28,
-        "high": 46620.96,
-        "low": 45966.86,
-        "close": 46551.13
-      },
       {
         "date": "2026-09-07",
         "open": 46724.0,
@@ -1825,6 +1864,13 @@
         "high": 42212.98,
         "low": 41034.21,
         "close": 42043.09
+      },
+      {
+        "date": "2026-12-04",
+        "open": 42348.64,
+        "high": 42466.63,
+        "low": 40937.9,
+        "close": 40963.46
       }
     ],
     "tpex": [
@@ -1848,16 +1894,16 @@
         "high": 324.94,
         "low": 311.59,
         "close": 324.92
+      },
+      {
+        "date": "2026-12-04",
+        "open": 326.04,
+        "high": 330.44,
+        "low": 317.67,
+        "close": 317.9
       }
     ],
     "futuresNight": [
-      {
-        "date": "2026-09-04",
-        "open": 45902.0,
-        "high": 46559.0,
-        "low": 45726.0,
-        "close": 46487.0
-      },
       {
         "date": "2026-09-07",
         "open": 46622.0,
@@ -2270,6 +2316,13 @@
         "high": 41564.0,
         "low": 40828.0,
         "close": 41394.0
+      },
+      {
+        "date": "2026-12-04",
+        "open": 41990.0,
+        "high": 42440.0,
+        "low": 41033.0,
+        "close": 42261.0
       }
     ],
     "foreignFx": []
@@ -2286,7 +2339,8 @@
     "fred_fx": "https://fred.stlouisfed.org/series/DEXTAUS"
   },
   "errors": [
-    "foreign_fx: API連線失敗（已重試3次）：urllib第1次：The read operation timed out; curl第1次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-06&coed=2026-12-03']' returned non-zero exit status 92.; urllib第2次：The read operation timed out; curl第2次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-06&coed=2026-12-03']' returned non-zero exit status 92.; urllib第3次：The read operation timed out; curl第3次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-06&coed=2026-12-03']' returned non-zero exit status 92.",
+    "foreign_fx: API連線失敗（已重試3次）：urllib第1次：The read operation timed out; curl第1次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-07&coed=2026-12-04']' returned non-zero exit status 92.; urllib第2次：The read operation timed out; curl第2次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-07&coed=2026-12-04']' returned non-zero exit status 92.; urllib第3次：The read operation timed out; curl第3次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-07&coed=2026-12-04']' returned non-zero exit status 92.",
+    "credit: 證交所信用交易彙總欄位缺失",
     "foreign_fx: 外資與新台幣匯率同步資料取得失敗"
   ]
 }
