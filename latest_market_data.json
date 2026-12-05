@@ -2,7 +2,7 @@
   "ok": true,
   "model_version": "1.0 + 2.0",
   "decision_clock": "台灣時間 08:30 開盤前",
-  "generated_at": "2026-12-04T10:52:55+00:00",
+  "generated_at": "2026-12-05T03:13:56+00:00",
   "trading_day": "2026-12-04",
   "input": {
     "taiexCloseMa20Pct": 0.9334,
@@ -20,17 +20,17 @@
     "basisPercentile": 1.18,
     "nightPct": 3.8609,
     "foreignOiPct": -80.2277,
-    "pcrPercentile": 73.91,
+    "pcrPercentile": 72.73,
     "priceRet5": 4.2113,
-    "marginRet5": 0.7842,
-    "marginRet20": -24.031,
-    "shortRet5": 18.9061,
-    "soxRet1": 3.9005,
-    "soxRet5": 13.988,
-    "soxRet20": -2.5939,
-    "nasdaqRet5": 5.0336,
-    "nasdaqRet20": -3.7437,
-    "soxRelative20": 1.1498,
+    "marginRet5": 1.5829,
+    "marginRet20": -18.1764,
+    "shortRet5": 14.4586,
+    "soxRet1": -6.3966,
+    "soxRet5": 1.9133,
+    "soxRet20": 3.899,
+    "nasdaqRet5": 0.2374,
+    "nasdaqRet20": -0.5273,
+    "soxRelative20": 4.4263,
     "atrPercentile": 85.92,
     "drawdown20": -7.4422,
     "bearGap": true
@@ -53,8 +53,8 @@
     "pricePct": -2.5679,
     "marginPct": null,
     "shortPct": null,
-    "soxPct": 3.9005,
-    "soxRet5": 13.988,
+    "soxPct": -6.3966,
+    "soxRet5": 1.9133,
     "bearGap": true
   },
   "previous_reference": {
@@ -149,29 +149,22 @@
       "foreign_oi_pct": -80.2277,
       "pcr_oi": 57.9,
       "pcr_date": "2026/12/4",
-      "pcr_percentile": 73.91,
+      "pcr_percentile": 72.73,
       "basis_pct": -0.6676,
       "basis_percentile": 1.18
     },
     "credit": {
-      "margin_ret5": 0.7842,
-      "margin_ret20": -24.031,
-      "short_ret5": 18.9061
+      "margin_ret5": 1.5829,
+      "margin_ret20": -18.1764,
+      "short_ret5": 14.4586
     },
     "sox": {
-      "date": "2026-12-03",
-      "close": 10002.29,
-      "previous": 9626.8,
-      "change_pct": 3.9005,
+      "date": "2026-12-04",
+      "close": 9362.48,
+      "previous": 10002.29,
+      "change_pct": -6.3966,
       "crosscheck": "2026-12-03｜History of Market 10,002.29／Nasdaq 10,002.29，差異 0.00%",
       "history": [
-        {
-          "date": "2026-09-10",
-          "open": 11663.0,
-          "high": 11733.68,
-          "low": 11561.03,
-          "close": 11614.17
-        },
         {
           "date": "2026-09-11",
           "open": 11753.87,
@@ -584,24 +577,25 @@
           "high": 10093.44,
           "low": 9669.74,
           "close": 10002.29
+        },
+        {
+          "date": "2026-12-04",
+          "open": 10002.29,
+          "high": 9539.64,
+          "low": 9278.78,
+          "close": 9362.48,
+          "snapshot": true
         }
       ],
-      "ret5": 13.988,
-      "ret20": -2.5939
+      "ret5": 1.9133,
+      "ret20": 3.899
     },
     "nasdaq": {
-      "date": "2026-12-03",
-      "close": 24773.02,
-      "previous": 24689.01,
-      "change_pct": 0.3403,
+      "date": "2026-12-04",
+      "close": 24186.78,
+      "previous": 24773.02,
+      "change_pct": -2.3664,
       "history": [
-        {
-          "date": "2026-09-10",
-          "open": 26021.05,
-          "high": 26178.25,
-          "low": 25979.54,
-          "close": 26081.72
-        },
         {
           "date": "2026-09-11",
           "open": 26289.41,
@@ -1014,10 +1008,18 @@
           "high": 24865.43,
           "low": 24506.61,
           "close": 24773.02
+        },
+        {
+          "date": "2026-12-04",
+          "open": 24773.02,
+          "high": 24531.22,
+          "low": 24063.13,
+          "close": 24186.78,
+          "snapshot": true
         }
       ],
-      "ret5": 5.0336,
-      "ret20": -3.7437
+      "ret5": 0.2374,
+      "ret20": -0.5273
     },
     "risk": {
       "atr_percentile": 85.92,
@@ -1030,13 +1032,6 @@
   },
   "charts": {
     "sox": [
-      {
-        "date": "2026-09-10",
-        "open": 11663.0,
-        "high": 11733.68,
-        "low": 11561.03,
-        "close": 11614.17
-      },
       {
         "date": "2026-09-11",
         "open": 11753.87,
@@ -1449,6 +1444,14 @@
         "high": 10093.44,
         "low": 9669.74,
         "close": 10002.29
+      },
+      {
+        "date": "2026-12-04",
+        "open": 10002.29,
+        "high": 9539.64,
+        "low": 9278.78,
+        "close": 9362.48,
+        "snapshot": true
       }
     ],
     "taiex": [
@@ -2339,8 +2342,9 @@
     "fred_fx": "https://fred.stlouisfed.org/series/DEXTAUS"
   },
   "errors": [
-    "foreign_fx: API連線失敗（已重試3次）：urllib第1次：The read operation timed out; curl第1次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-07&coed=2026-12-04']' returned non-zero exit status 92.; urllib第2次：The read operation timed out; curl第2次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-07&coed=2026-12-04']' returned non-zero exit status 92.; urllib第3次：The read operation timed out; curl第3次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-07&coed=2026-12-04']' returned non-zero exit status 92.",
-    "credit: 證交所信用交易彙總欄位缺失",
+    "foreign_fx: API連線失敗（已重試3次）：urllib第1次：The read operation timed out; curl第1次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-08&coed=2026-12-05']' returned non-zero exit status 92.; urllib第2次：The read operation timed out; curl第2次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-08&coed=2026-12-05']' returned non-zero exit status 92.; urllib第3次：The read operation timed out; curl第3次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-08&coed=2026-12-05']' returned non-zero exit status 92.",
+    "twse_indices: API連線失敗（已重試3次）：urllib第1次：HTTP Error 307: Temporary Redirect; curl第1次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261204&type=IND&response=json']' returned non-zero exit status 52.; urllib第2次：Remote end closed connection without response; curl第2次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261204&type=IND&response=json']' returned non-zero exit status 52.; urllib第3次：Remote end closed connection without response; curl第3次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261204&type=IND&response=json']' returned non-zero exit status 52.",
+    "credit: API連線失敗（已重試3次）：urllib第1次：Remote end closed connection without response; curl第1次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261204&selectType=ALL&response=json']' returned non-zero exit status 52.; urllib第2次：Remote end closed connection without response; curl第2次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261204&selectType=ALL&response=json']' returned non-zero exit status 52.; urllib第3次：Remote end closed connection without response; curl第3次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261204&selectType=ALL&response=json']' returned non-zero exit status 52.",
     "foreign_fx: 外資與新台幣匯率同步資料取得失敗"
   ]
 }
