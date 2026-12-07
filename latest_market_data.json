@@ -2,7 +2,7 @@
   "ok": true,
   "model_version": "1.0 + 2.0",
   "decision_clock": "台灣時間 08:30 開盤前",
-  "generated_at": "2026-12-06T02:52:27+00:00",
+  "generated_at": "2026-12-07T02:57:15+00:00",
   "trading_day": "2026-12-04",
   "input": {
     "taiexCloseMa20Pct": 0.9334,
@@ -18,9 +18,9 @@
     "tpexRelative5": 7.032,
     "tpexRelative20": 1.3872,
     "basisPercentile": 1.18,
-    "nightPct": 3.8609,
+    "nightPct": 0.0197,
     "foreignOiPct": -80.2277,
-    "pcrPercentile": 71.43,
+    "pcrPercentile": 70.0,
     "priceRet5": 4.2113,
     "marginRet5": 1.5829,
     "marginRet20": -18.1764,
@@ -47,7 +47,7 @@
     "bothUp": false,
     "breadthPositive": false,
     "basisPct": -0.6676,
-    "nightPct": 3.8609,
+    "nightPct": 0.0197,
     "foreignNet": -103586,
     "pcrOi": 57.9,
     "pricePct": -2.5679,
@@ -142,14 +142,14 @@
     },
     "futures": {
       "day": 40690.0,
-      "night": 42261.0,
-      "night_date": "2026-12-04",
+      "night": 40698.0,
+      "night_date": "2026-12-07",
       "foreign_net": -103586,
       "open_interest": 129115.0,
       "foreign_oi_pct": -80.2277,
       "pcr_oi": 57.9,
       "pcr_date": "2026/12/4",
-      "pcr_percentile": 71.43,
+      "pcr_percentile": 70.0,
       "basis_pct": -0.6676,
       "basis_percentile": 1.18
     },
@@ -1911,13 +1911,6 @@
     ],
     "futuresNight": [
       {
-        "date": "2026-09-07",
-        "open": 46622.0,
-        "high": 47236.0,
-        "low": 46560.0,
-        "close": 47182.0
-      },
-      {
         "date": "2026-09-08",
         "open": 47513.0,
         "high": 47536.0,
@@ -2329,6 +2322,13 @@
         "high": 42440.0,
         "low": 41033.0,
         "close": 42261.0
+      },
+      {
+        "date": "2026-12-07",
+        "open": 40734.0,
+        "high": 41176.0,
+        "low": 40368.0,
+        "close": 40698.0
       }
     ],
     "foreignFx": []
@@ -2345,7 +2345,7 @@
     "fred_fx": "https://fred.stlouisfed.org/series/DEXTAUS"
   },
   "errors": [
-    "foreign_fx: API連線失敗（已重試3次）：urllib第1次：The read operation timed out; curl第1次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-09&coed=2026-12-06']' returned non-zero exit status 92.; urllib第2次：The read operation timed out; curl第2次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-09&coed=2026-12-06']' returned non-zero exit status 92.; urllib第3次：The read operation timed out; curl第3次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-09&coed=2026-12-06']' returned non-zero exit status 92.",
+    "foreign_fx: API連線失敗（已重試3次）：urllib第1次：The read operation timed out; curl第1次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-10&coed=2026-12-07']' returned non-zero exit status 92.; urllib第2次：The read operation timed out; curl第2次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-10&coed=2026-12-07']' returned non-zero exit status 92.; urllib第3次：The read operation timed out; curl第3次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-07-10&coed=2026-12-07']' returned non-zero exit status 92.",
     "foreign_fx: 外資與新台幣匯率同步資料取得失敗"
   ]
 }
