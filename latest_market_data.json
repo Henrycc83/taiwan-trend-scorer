@@ -2,37 +2,37 @@
   "ok": true,
   "model_version": "1.0 + 2.0",
   "decision_clock": "台灣時間 08:30 開盤前",
-  "generated_at": "2026-12-15T15:51:14+00:00",
-  "trading_day": "2026-12-15",
+  "generated_at": "2026-12-16T09:39:55+00:00",
+  "trading_day": "2026-12-16",
   "input": {
-    "taiexCloseMa20Pct": -7.488,
-    "taiexMa20Slope5": -3.0674,
-    "taiexRet20": -9.9522,
+    "taiexCloseMa20Pct": -5.1245,
+    "taiexMa20Slope5": -2.8019,
+    "taiexRet20": -8.2806,
     "taiexSupport": true,
-    "tpexCloseMa20Pct": -5.1709,
-    "tpexMa20Slope5": -2.9023,
-    "tpexRet20": -8.4276,
+    "tpexCloseMa20Pct": -1.4666,
+    "tpexMa20Slope5": -2.5063,
+    "tpexRet20": -5.4073,
     "tpexSupport": true,
-    "bothUp": false,
-    "breadthPositive": false,
-    "tpexRelative5": -0.38430000000000053,
-    "tpexRelative20": 1.5245999999999995,
-    "basisPercentile": 11.36,
-    "nightPct": 1.8434,
-    "foreignOiPct": -72.9401,
-    "pcrPercentile": 81.82,
-    "priceRet5": -7.3755,
+    "bothUp": true,
+    "breadthPositive": true,
+    "tpexRelative5": 0.8628999999999998,
+    "tpexRelative20": 2.8732999999999995,
+    "basisPercentile": 52.27,
+    "nightPct": -3.053,
+    "foreignOiPct": -75.7614,
+    "pcrPercentile": 13.04,
+    "priceRet5": -4.5732,
     "marginRet5": -2.5748,
     "marginRet20": -17.8241,
     "shortRet5": 8.6912,
-    "soxRet1": -3.0734,
-    "soxRet5": -1.1763,
-    "soxRet20": -12.4207,
-    "nasdaqRet5": -2.1711,
-    "nasdaqRet20": -7.2705,
-    "soxRelative20": -5.1502,
-    "atrPercentile": 66.67,
-    "drawdown20": -14.1308,
+    "soxRet1": -0.5164,
+    "soxRet5": -1.048,
+    "soxRet20": -8.0167,
+    "nasdaqRet5": -3.8278,
+    "nasdaqRet20": -5.7256,
+    "soxRelative20": -2.2911,
+    "atrPercentile": 68.35,
+    "drawdown20": -12.3125,
     "bearGap": true
   },
   "classic_input": {
@@ -44,50 +44,50 @@
     "tpexAboveMa20": false,
     "taiexSupport": true,
     "tpexSupport": true,
-    "bothUp": false,
-    "breadthPositive": false,
-    "basisPct": -0.3741,
-    "nightPct": 1.8434,
-    "foreignNet": -93429,
-    "pcrOi": 58.52,
-    "pricePct": -2.5011,
-    "marginPct": -0.3831,
-    "shortPct": -5.4548,
-    "soxPct": -3.0734,
-    "soxRet5": -1.1763,
+    "bothUp": true,
+    "breadthPositive": true,
+    "basisPct": 0.1315,
+    "nightPct": -3.053,
+    "foreignNet": -99571,
+    "pcrOi": 33.66,
+    "pricePct": 2.1175,
+    "marginPct": null,
+    "shortPct": null,
+    "soxPct": -0.5164,
+    "soxRet5": -1.048,
     "bearGap": true
   },
   "previous_reference": {
-    "trading_day": "2026-12-14",
+    "trading_day": "2026-12-15",
     "input": {
-      "taiexCloseMa20Pct": -5.5975,
-      "taiexMa20Slope5": -3.0217,
-      "taiexRet20": -9.7756,
+      "taiexCloseMa20Pct": -7.488,
+      "taiexMa20Slope5": -3.0674,
+      "taiexRet20": -9.9522,
       "taiexSupport": true,
-      "tpexCloseMa20Pct": -3.494,
-      "tpexMa20Slope5": -2.9345,
-      "tpexRet20": -10.0714,
+      "tpexCloseMa20Pct": -5.1709,
+      "tpexMa20Slope5": -2.9023,
+      "tpexRet20": -8.4276,
       "tpexSupport": true,
       "bothUp": false,
       "breadthPositive": false,
-      "tpexRelative5": 0.3968999999999996,
-      "tpexRelative20": -0.29579999999999984,
-      "basisPercentile": 47.73,
-      "nightPct": 0.634,
-      "foreignOiPct": -70.9576,
-      "pcrPercentile": 90.48,
-      "priceRet5": -4.7783,
-      "marginRet5": -3.0109,
-      "marginRet20": -21.0166,
-      "shortRet5": -3.9587,
-      "soxRet1": 4.2398,
-      "soxRet5": -2.0789,
-      "soxRet20": -12.7427,
-      "nasdaqRet5": -2.4758,
-      "nasdaqRet20": -7.0099,
-      "soxRelative20": -5.732799999999999,
-      "atrPercentile": 71.43,
-      "drawdown20": -11.928,
+      "tpexRelative5": -0.38430000000000053,
+      "tpexRelative20": 1.5245999999999995,
+      "basisPercentile": 11.36,
+      "nightPct": 1.8434,
+      "foreignOiPct": -72.9401,
+      "pcrPercentile": 81.82,
+      "priceRet5": -7.3755,
+      "marginRet5": -2.5748,
+      "marginRet20": -17.8241,
+      "shortRet5": 8.6912,
+      "soxRet1": -3.0734,
+      "soxRet5": -1.1763,
+      "soxRet20": -12.4207,
+      "nasdaqRet5": -2.1711,
+      "nasdaqRet20": -7.2705,
+      "soxRelative20": -5.1502,
+      "atrPercentile": 66.67,
+      "drawdown20": -14.1308,
       "bearGap": true
     },
     "classic_input": {
@@ -101,15 +101,15 @@
       "tpexSupport": true,
       "bothUp": false,
       "breadthPositive": false,
-      "basisPct": 0.1022,
-      "nightPct": 0.634,
-      "foreignNet": -91932,
-      "pcrOi": 60.67,
-      "pricePct": 0.5807,
-      "marginPct": null,
-      "shortPct": null,
-      "soxPct": 4.2398,
-      "soxRet5": -2.0789,
+      "basisPct": -0.3741,
+      "nightPct": 1.8434,
+      "foreignNet": -93429,
+      "pcrOi": 58.52,
+      "pricePct": -2.5011,
+      "marginPct": -0.3831,
+      "shortPct": -5.4548,
+      "soxPct": -3.0734,
+      "soxRet5": -1.1763,
       "bearGap": true
     }
   },
@@ -119,65 +119,52 @@
   },
   "market": {
     "taiex": {
-      "close": 36102.06,
-      "previous": 37028.17,
+      "close": 36866.52,
+      "previous": 36102.06,
       "mas": {
-        "5": 37491.61,
-        "10": 38957.97,
-        "20": 39024.2
+        "5": 37138.25,
+        "10": 38519.42,
+        "20": 38857.78
       },
-      "ret5": -7.3755,
-      "ret20": -9.9522
+      "ret5": -4.5732,
+      "ret20": -8.2806
     },
     "tpex": {
-      "close": 280.77,
-      "previous": 286.98,
+      "close": 290.92,
+      "previous": 280.77,
       "mas": {
-        "5": 294.17,
-        "10": 302.91,
-        "20": 296.08
+        "5": 291.93,
+        "10": 300.91,
+        "20": 295.25
       },
-      "ret5": -7.7598,
-      "ret20": -8.4276
+      "ret5": -3.7103,
+      "ret20": -5.4073
     },
     "futures": {
-      "day": 35967.0,
-      "night": 36630.0,
-      "night_date": "2026-12-15",
-      "foreign_net": -93429,
-      "open_interest": 128090.0,
-      "foreign_oi_pct": -72.9401,
-      "pcr_oi": 58.52,
-      "pcr_date": "2026/12/15",
-      "pcr_percentile": 81.82,
-      "basis_pct": -0.3741,
-      "basis_percentile": 11.36
+      "day": 36915.0,
+      "night": 35788.0,
+      "night_date": "2026-12-16",
+      "foreign_net": -99571,
+      "open_interest": 131427.0,
+      "foreign_oi_pct": -75.7614,
+      "pcr_oi": 33.66,
+      "pcr_date": "2026/12/16",
+      "pcr_percentile": 13.04,
+      "basis_pct": 0.1315,
+      "basis_percentile": 52.27
     },
     "credit": {
-      "margin_previous": 419654018.0,
-      "margin_current": 418046497.0,
-      "margin_pct": -0.3831,
-      "short_previous": 215368.0,
-      "short_current": 203620.0,
-      "short_pct": -5.4548,
       "margin_ret5": -2.5748,
       "margin_ret20": -17.8241,
       "short_ret5": 8.6912
     },
     "sox": {
-      "date": "2026-12-14",
-      "close": 8886.08,
-      "previous": 9167.84,
-      "change_pct": -3.0734,
-      "crosscheck": "2026-12-14｜History of Market 8,886.08／Nasdaq 8,886.08，差異 0.00%",
+      "date": "2026-12-15",
+      "close": 8840.19,
+      "previous": 8886.08,
+      "change_pct": -0.5164,
+      "crosscheck": "2026-12-15｜History of Market 8,840.19／Nasdaq 8,840.19，差異 0.00%",
       "history": [
-        {
-          "date": "2026-09-21",
-          "open": 12145.93,
-          "high": 12491.61,
-          "low": 12059.3,
-          "close": 12433.17
-        },
         {
           "date": "2026-09-22",
           "open": 12338.88,
@@ -590,24 +577,24 @@
           "high": 9385.28,
           "low": 8883.34,
           "close": 8886.08
+        },
+        {
+          "date": "2026-12-15",
+          "open": 8998.48,
+          "high": 9122.51,
+          "low": 8838.3,
+          "close": 8840.19
         }
       ],
-      "ret5": -1.1763,
-      "ret20": -12.4207
+      "ret5": -1.048,
+      "ret20": -8.0167
     },
     "nasdaq": {
-      "date": "2026-12-14",
-      "close": 23308.75,
-      "previous": 23587.96,
-      "change_pct": -1.1837,
+      "date": "2026-12-15",
+      "close": 23106.43,
+      "previous": 23308.75,
+      "change_pct": -0.868,
       "history": [
-        {
-          "date": "2026-09-21",
-          "open": 26723.19,
-          "high": 27183.93,
-          "low": 26707.42,
-          "close": 27122.09
-        },
         {
           "date": "2026-09-22",
           "open": 27161.2,
@@ -1020,34 +1007,36 @@
           "high": 23914.22,
           "low": 23305.5,
           "close": 23308.75
+        },
+        {
+          "date": "2026-12-15",
+          "open": 23525.23,
+          "high": 23543.52,
+          "low": 23104.2,
+          "close": 23106.43
         }
       ],
-      "ret5": -2.1711,
-      "ret20": -7.2705
+      "ret5": -3.8278,
+      "ret20": -5.7256
     },
     "risk": {
-      "atr_percentile": 66.67,
-      "drawdown20": -14.1308
+      "atr_percentile": 68.35,
+      "drawdown20": -12.3125
     },
     "foreign_fx": {
       "signal": "divergent",
       "foreign_direction": "up",
       "twd_direction": "down",
       "as_of": "2026-12-11",
-      "foreign_as_of": "2026-12-15",
+      "foreign_as_of": "2026-12-16",
       "fx_as_of": "2026-12-11",
-      "foreign_latest_bn": -8.977,
+      "foreign_latest_bn": 0.056,
       "usd_twd_latest": 33.06,
       "foreign_ma5_bn": -25.97,
       "foreign_ma20_bn": -26.17,
       "usd_twd_ma5": 33.016,
       "usd_twd_ma20": 32.968,
       "history": [
-        {
-          "date": "2026-09-23",
-          "foreign_net_bn": 37.313,
-          "usd_twd": 31.73
-        },
         {
           "date": "2026-09-24",
           "foreign_net_bn": -32.965,
@@ -1342,19 +1331,17 @@
           "date": "2026-12-15",
           "foreign_net_bn": -8.977,
           "usd_twd": null
+        },
+        {
+          "date": "2026-12-16",
+          "foreign_net_bn": 0.056,
+          "usd_twd": null
         }
       ]
     }
   },
   "charts": {
     "sox": [
-      {
-        "date": "2026-09-21",
-        "open": 12145.93,
-        "high": 12491.61,
-        "low": 12059.3,
-        "close": 12433.17
-      },
       {
         "date": "2026-09-22",
         "open": 12338.88,
@@ -1767,16 +1754,16 @@
         "high": 9385.28,
         "low": 8883.34,
         "close": 8886.08
+      },
+      {
+        "date": "2026-12-15",
+        "open": 8998.48,
+        "high": 9122.51,
+        "low": 8838.3,
+        "close": 8840.19
       }
     ],
     "taiex": [
-      {
-        "date": "2026-09-16",
-        "open": 45546.56,
-        "high": 46077.82,
-        "low": 45546.56,
-        "close": 45848.9
-      },
       {
         "date": "2026-09-17",
         "open": 45936.11,
@@ -2189,6 +2176,13 @@
         "high": 36694.53,
         "low": 35980.87,
         "close": 36102.06
+      },
+      {
+        "date": "2026-12-16",
+        "open": 35875.92,
+        "high": 36947.41,
+        "low": 34847.88,
+        "close": 36866.52
       }
     ],
     "tpex": [
@@ -2268,16 +2262,16 @@
         "high": 289.05,
         "low": 276.49,
         "close": 280.77
+      },
+      {
+        "date": "2026-12-16",
+        "open": 279.87,
+        "high": 290.92,
+        "low": 265.21,
+        "close": 290.92
       }
     ],
     "futuresNight": [
-      {
-        "date": "2026-09-16",
-        "open": 45533.0,
-        "high": 45736.0,
-        "low": 45330.0,
-        "close": 45529.0
-      },
       {
         "date": "2026-09-17",
         "open": 46153.0,
@@ -2690,14 +2684,16 @@
         "high": 37719.0,
         "low": 36593.0,
         "close": 36630.0
+      },
+      {
+        "date": "2026-12-16",
+        "open": 36034.0,
+        "high": 36448.0,
+        "low": 35730.0,
+        "close": 35788.0
       }
     ],
     "foreignFx": [
-      {
-        "date": "2026-09-23",
-        "foreign_net_bn": 37.313,
-        "usd_twd": 31.73
-      },
       {
         "date": "2026-09-24",
         "foreign_net_bn": -32.965,
@@ -2992,6 +2988,11 @@
         "date": "2026-12-15",
         "foreign_net_bn": -8.977,
         "usd_twd": null
+      },
+      {
+        "date": "2026-12-16",
+        "foreign_net_bn": 0.056,
+        "usd_twd": null
       }
     ]
   },
@@ -3006,5 +3007,7 @@
     "nasdaq": "https://www.nasdaq.com/market-activity/index/comp",
     "fred_fx": "https://fred.stlouisfed.org/series/DEXTAUS"
   },
-  "errors": []
+  "errors": [
+    "credit: 證交所信用交易彙總欄位缺失"
+  ]
 }
