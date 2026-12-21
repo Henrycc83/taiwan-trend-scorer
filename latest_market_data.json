@@ -2,7 +2,7 @@
   "ok": true,
   "model_version": "1.0 + 2.0",
   "decision_clock": "台灣時間 08:30 開盤前",
-  "generated_at": "2026-12-20T00:16:17+00:00",
+  "generated_at": "2026-12-21T00:50:23+00:00",
   "trading_day": "2026-12-18",
   "input": {
     "taiexCloseMa20Pct": -1.3667,
@@ -17,10 +17,10 @@
     "breadthPositive": false,
     "tpexRelative5": -1.1543999999999999,
     "tpexRelative20": 7.3229999999999995,
-    "basisPercentile": 98.86,
-    "nightPct": 3.4007,
+    "basisPercentile": 98.85,
+    "nightPct": 2.1003,
     "foreignOiPct": -83.8725,
-    "pcrPercentile": 19.05,
+    "pcrPercentile": 15.0,
     "priceRet5": 4.4086,
     "marginRet5": -0.4388,
     "marginRet20": -3.0473,
@@ -47,7 +47,7 @@
     "bothUp": false,
     "breadthPositive": false,
     "basisPct": 0.8315,
-    "nightPct": 3.4007,
+    "nightPct": 2.1003,
     "foreignNet": -104631,
     "pcrOi": 38.01,
     "pricePct": 0.4446,
@@ -142,16 +142,16 @@
     },
     "futures": {
       "day": 38757.0,
-      "night": 40075.0,
-      "night_date": "2026-12-18",
+      "night": 39571.0,
+      "night_date": "2026-12-21",
       "foreign_net": -104631,
       "open_interest": 124750.0,
       "foreign_oi_pct": -83.8725,
       "pcr_oi": 38.01,
       "pcr_date": "2026/12/18",
-      "pcr_percentile": 19.05,
+      "pcr_percentile": 15.0,
       "basis_pct": 0.8315,
-      "basis_percentile": 98.86
+      "basis_percentile": 98.85
     },
     "credit": {
       "margin_previous": 424526530.0,
@@ -2293,13 +2293,6 @@
     ],
     "futuresNight": [
       {
-        "date": "2026-09-21",
-        "open": 47494.0,
-        "high": 47584.0,
-        "low": 47208.0,
-        "close": 47405.0
-      },
-      {
         "date": "2026-09-22",
         "open": 48121.0,
         "high": 48805.0,
@@ -2711,6 +2704,13 @@
         "high": 40111.0,
         "low": 38533.0,
         "close": 40075.0
+      },
+      {
+        "date": "2026-12-21",
+        "open": 38670.0,
+        "high": 39766.0,
+        "low": 38651.0,
+        "close": 39571.0
       }
     ],
     "foreignFx": [
