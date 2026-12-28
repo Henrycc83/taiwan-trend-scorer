@@ -2,7 +2,7 @@
   "ok": true,
   "model_version": "1.0 + 2.0",
   "decision_clock": "台灣時間 08:30 開盤前",
-  "generated_at": "2026-12-27T01:06:18+00:00",
+  "generated_at": "2026-12-28T01:48:15+00:00",
   "trading_day": "2026-12-24",
   "input": {
     "taiexCloseMa20Pct": -2.2883,
@@ -17,10 +17,10 @@
     "breadthPositive": true,
     "tpexRelative5": -3.8197,
     "tpexRelative20": 2.9708,
-    "basisPercentile": 89.66,
-    "nightPct": -0.3759,
-    "foreignOiPct": null,
-    "pcrPercentile": null,
+    "basisPercentile": 89.53,
+    "nightPct": -0.8302,
+    "foreignOiPct": -82.113,
+    "pcrPercentile": 73.68,
     "priceRet5": -0.5937,
     "marginRet5": -0.9731,
     "marginRet20": -3.2427,
@@ -47,9 +47,9 @@
     "bothUp": true,
     "breadthPositive": true,
     "basisPct": 0.6992,
-    "nightPct": -0.3759,
-    "foreignNet": null,
-    "pcrOi": null,
+    "nightPct": -0.8302,
+    "foreignNet": -99484,
+    "pcrOi": 59.95,
     "pricePct": 2.063,
     "marginPct": 0.0393,
     "shortPct": 6.96,
@@ -114,7 +114,7 @@
     }
   },
   "data_quality": {
-    "completeness": 91.7,
+    "completeness": 100.0,
     "critical_missing": []
   },
   "market": {
@@ -142,16 +142,16 @@
     },
     "futures": {
       "day": 38306.0,
-      "night": 38162.0,
-      "night_date": "2026-12-24",
-      "foreign_net": null,
+      "night": 37988.0,
+      "night_date": "2026-12-28",
+      "foreign_net": -99484,
       "open_interest": 121155.0,
-      "foreign_oi_pct": null,
-      "pcr_oi": null,
-      "pcr_date": "",
-      "pcr_percentile": null,
+      "foreign_oi_pct": -82.113,
+      "pcr_oi": 59.95,
+      "pcr_date": "2026/12/24",
+      "pcr_percentile": 73.68,
       "basis_pct": 0.6992,
-      "basis_percentile": 89.66
+      "basis_percentile": 89.53
     },
     "credit": {
       "margin_previous": 420230102.0,
@@ -2321,13 +2321,6 @@
     ],
     "futuresNight": [
       {
-        "date": "2026-09-29",
-        "open": 47915.0,
-        "high": 48296.0,
-        "low": 47769.0,
-        "close": 47956.0
-      },
-      {
         "date": "2026-09-30",
         "open": 47992.0,
         "high": 48619.0,
@@ -2739,6 +2732,13 @@
         "high": 38203.0,
         "low": 37272.0,
         "close": 38162.0
+      },
+      {
+        "date": "2026-12-28",
+        "open": 38190.0,
+        "high": 38746.0,
+        "low": 37901.0,
+        "close": 37988.0
       }
     ],
     "foreignFx": [
@@ -3055,8 +3055,5 @@
     "nasdaq": "https://www.nasdaq.com/market-activity/index/comp",
     "fred_fx": "https://fred.stlouisfed.org/series/DEXTAUS"
   },
-  "errors": [
-    "foreign_oi: API連線失敗（已重試3次）：urllib第1次：HTTP Error 403: Forbidden; curl第1次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://www.taifex.com.tw/cht/3/futContractsDateExcel']' returned non-zero exit status 22.; urllib第2次：HTTP Error 403: Forbidden; curl第2次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://www.taifex.com.tw/cht/3/futContractsDateExcel']' returned non-zero exit status 22.; urllib第3次：HTTP Error 403: Forbidden; curl第3次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://www.taifex.com.tw/cht/3/futContractsDateExcel']' returned non-zero exit status 22.",
-    "pcr: API連線失敗（已重試3次）：urllib第1次：HTTP Error 403: Forbidden; curl第1次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://www.taifex.com.tw/enl/eng3/pcRatio?menuid1=03']' returned non-zero exit status 22.; urllib第2次：HTTP Error 403: Forbidden; curl第2次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://www.taifex.com.tw/enl/eng3/pcRatio?menuid1=03']' returned non-zero exit status 22.; urllib第3次：HTTP Error 403: Forbidden; curl第3次：Command '['/usr/bin/curl', '-L', '-sS', '--fail', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) TrendScorer/2.0', 'https://www.taifex.com.tw/enl/eng3/pcRatio?menuid1=03']' returned non-zero exit status 22."
-  ]
+  "errors": []
 }
